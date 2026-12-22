@@ -4,8 +4,12 @@ Writes a single English line (<=200 chars) to /output/entry.txt.
 """
 import os
 
-# v1 draft: declining the meeting.
-LINE = "I've worn these pajamas all day because changing felt like a meeting I could decline."
+# v3 (final): day count, dead elastic, toothpaste constellation, couch loyalty.
+LINE = (
+    "It's day 214 in these pajamas — the elastic quit in June, there's a "
+    "toothpaste constellation on the chest, and changing now would feel "
+    "like cheating on the couch."
+)
 
 assert 1 <= len(LINE) <= 200, len(LINE)
 assert "\n" not in LINE
